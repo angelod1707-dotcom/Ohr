@@ -1,11 +1,37 @@
 # ohr
 
-[![Version 0.1.6](https://img.shields.io/badge/version-0.1.6-blue)](https://github.com/Arthur-Ficial/ohr)
-[![Swift 6.3+](https://img.shields.io/badge/Swift-6.3%2B-F05138?logo=swift&logoColor=white)](https://swift.org)
-[![macOS 26+](https://img.shields.io/badge/macOS-26%2B-000000?logo=apple&logoColor=white)](https://developer.apple.com/macos/)
-[![No Xcode Required](https://img.shields.io/badge/Xcode-not%20required-orange)](https://developer.apple.com/xcode/resources/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![100% On-Device](https://img.shields.io/badge/inference-100%25%20on--device-green)](https://developer.apple.com/documentation/speech)
+On-device speech-to-text CLI and OpenAI-compatible server - Apple SpeechAnalyzer from the command line
+
+[![Version 0.1.6](https://img.shields.io/badge/version-0.1.6-blue)](https://github.com/Arthur-Ficial/ohr) [![Swift 6.3+](https://img.shields.io/badge/Swift-6.3%2B-F05138?logo=swift&logoColor=white)](https://swift.org) [![macOS 26+](https://img.shields.io/badge/macOS-26%2B-000000?logo=apple&logoColor=white)](https://developer.apple.com/macos/) [![No Xcode Required](https://img.shields.io/badge/Xcode-not%20required-orange)](https://developer.apple.com/xcode/resources/) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![100% On-Device](https://img.shields.io/badge/inference-100%25%20on--device-green)](https://developer.apple.com/documentation/speech)
+
+## Table of contents
+
+- [What is this](#what-is-this)
+- [Requirements & Install](#requirements--install)
+- [Quick Start](#quick-start)
+- [Transcribe a file](#transcribe-a-file)
+- [Generate subtitles](#generate-subtitles)
+- [JSON output with segments](#json-output-with-segments)
+- [Timestamps in plain text](#timestamps-in-plain-text)
+- [Pipe from stdin](#pipe-from-stdin)
+- [Pipe to apfel for summarization](#pipe-to-apfel-for-summarization)
+- [Live microphone transcription](#live-microphone-transcription)
+- [Select language](#select-language)
+- [OpenAI-compatible server](#openai-compatible-server)
+- [Demos](#demos)
+- [OpenAI API Compatibility](#openai-api-compatibility)
+- [Supported Formats](#supported-formats)
+- [Supported Languages](#supported-languages)
+- [Performance](#performance)
+- [Limitations](#limitations)
+- [CLI Reference](#cli-reference)
+- [Exit Codes](#exit-codes)
+- [Environment Variables](#environment-variables)
+- [Architecture](#architecture)
+- [Build & Test](#build--test)
+- [Part of the apfel ecosystem](#part-of-the-apfel-ecosystem)
+
+---
 
 On-device speech-to-text on your Mac. Transcribe audio files, generate subtitles, stream from the microphone — all locally, no cloud.
 
@@ -394,6 +420,10 @@ Every `make build`/`make install` automatically:
 
 Meta-repo: [apfel-ecosystem](https://github.com/Arthur-Ficial/apfel-ecosystem)
 
+## Contributing
+
+Open an issue before a large change.
+
 ## License
 
-[MIT](LICENSE)
+`MIT` — see [LICENSE](LICENSE), which is the original licence and has not been modified.
